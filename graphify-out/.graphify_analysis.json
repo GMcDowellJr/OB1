@@ -7839,7 +7839,7 @@
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `corsHeaders` connect `Session Management` to `Memory API`, `Entity Extraction`?",
+      "question": "Why does `corsHeaders` connect `Session Management` to `Entity Extraction`, `Memory API`?",
       "why": "High betweenness centrality (0.024) - this node is a cross-community bridge."
     },
     {
@@ -7869,7 +7869,7 @@
     },
     {
       "type": "bridge_node",
-      "question": "Why does `writeReport()` connect `Conversation Reporting` to `ChatGPT Ingestion`, `Atomization Packs`, `Thought Ingestion`?",
+      "question": "Why does `writeReport()` connect `Conversation Reporting` to `Thought Ingestion`, `ChatGPT Ingestion`, `Atomization Packs`?",
       "why": "High betweenness centrality (0.022) - this node is a cross-community bridge."
     }
   ]
