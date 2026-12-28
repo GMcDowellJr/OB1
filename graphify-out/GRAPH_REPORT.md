@@ -1,4 +1,4 @@
-# Graph Report - OB1  (2026-12-21)
+# Graph Report - OB1  (2026-12-28)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -6,7 +6,7 @@
 ## Summary
 - 6011 nodes · 8002 edges · 571 communities (326 shown, 245 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 59 edges (avg confidence: 0.73)
-- Token cost: 16,505 input · 5,253 output
+- Token cost: 16,505 input · 5,289 output
 
 ## Graph Freshness
 - Built from commit: `1bec758f`
@@ -33,7 +33,7 @@
 - Thought Enrichment
 - Memory Recall
 - Taskflow Recall
-- Operating Model Management
+- Operating Model Activation
 - Recall Request
 - Smoke Testing
 - Duplicate Resolution API
@@ -42,17 +42,17 @@
 - REST Server Operations
 - Memory Provider
 - Stub Provider
-- Thought Capture
-- Entity Extraction
+- Capture Route
+- Entity Extraction Worker
 - Next.js Package
-- Plugin Index
+- Plugin Source Code
 - REST API Operations
 - Thought Classification
 - Telegram Webhook Setup
 - ChatGPT Ingestion
 - OB1 Memory Provider
 - Entity Extraction Config
-- Conversation Reporting
+- Conversation Importing
 - Thought Insertion
 - Activity Importing
 - Agent Memory Management
@@ -60,10 +60,10 @@
 - Dashboard API
 - Supabase Integration
 - File Conversion
-- Video Generation
+- Video Components
 - Gemini Sync Management
 - ChatGPT Sync
-- Manifest Configuration
+- Manifest File
 - Kanban Board
 - Thought Detail Page
 - Dashboard Sidebar
@@ -101,89 +101,89 @@
 - Meal Planning Metadata
 - Node TypeScript Config
 - Auditor Operations
-- Auto Capture Metadata
+- Recipe Metadata
 - Editorial Policy Metadata
 - Duplicate Deletion
-- Promotional Asset Generation
+- Promotional Assets
 - Testing Framework
 - Lint Sweep Metadata
 - Local Brain Metadata
-- Agent Memory Recipes
+- OpenClaw Recipe Metadata
 - Code Review Memory Metadata
 - Taskflow Work Log Metadata
 - Provenance Chains Metadata
 - Readwise Import Metadata
 - Template Metadata
-- Research Workflow
+- Research Decision Workflow
 - Gmail Wiki Backfill
-- Work Model Activation
-- World Model Diagnostics
+- Work Operating Model Activation
+- World Model Diagnostic Activation
 - Adaptive Capture Classification
 - Agent Memory API
-- Agent Memory Management
+- Agent Memory
 - Gmail Correspondents Backfill
 - Atomizer Services
 - Autodream Brain Sync
-- Brain Smoke Testing
+- Brain Smoke Test
 - Smoke Test Package
 - ChatGPT Conversation Import
 - Competitive Analysis
-- Content Deduplication
-- Daily Digest Generation
+- Content Fingerprint Deduplication
+- Daily Digest
 - Deal Memo Drafting
-- Edge Function Deployment
-- Edge Function Optimization
+- Deploy Edge Function
+- Edge Function Cost Optimization
 - Email History Import
-- Entity Wiki Management
+- Entity Wiki
 - Extension Template
 - Financial Model Review
-- Fingerprint Backfill
+- Fingerprint Dedup Backfill
 - Google Activity Import
-- Grok Export/Import
+- Grok Export Import
 - Heavy File Ingestion
-- Infographic Generation
+- Infographic Generator
 - Instagram Import
-- OpenClaw Agent Memory
+- OpenClaw Agent Memory Integration
 - Thought Extraction and Embedding
 - Integration Template
-- Blogger Journal Import
+- Journals Blogger Import
 - Kubernetes Deployment
-- Life Engine Services
+- Life Engine
 - Life Engine Video
-- Live Retrieval Services
+- Live Retrieval
 - Local Ollama Embeddings
 - Meeting Synthesis
-- Agentic Harnesses
-- Local HTTP Services
-- OB Graph Management
+- N-Agentic Harnesses
+- Local HTTP Service
+- OB Graph
 - Obsidian Vault Import
 - Open Brain Dashboard
-- Next Gen Dashboard
-- Pro Dashboard Services
+- Open Brain Dashboard Next
+- Open Brain Dashboard Pro
 - Per Agent Identity
 - Perplexity Conversation Import
 - Readwise Books Import
 - Readwise Capture
 - Recency Boosted Thoughts
-- Claudeception Recipes
-- Panning for Gold Recipes
-- Remote MCP Services
+- Claudeception Recipe
+- Panning for Gold Recipe
+- Remote MCP
 - Research Synthesis
 - Schema Aware Routing
 - Provenance Chains Schema
 - Schema Template
 - Auto Capture Skills
 - Claudeception Skills
-- OpenClaw Memory Skills
+- OpenClaw Agent Memory Skills
 - Panning for Gold Skills
 - Skills Template
 - Slack Capture
-- Nate Continuity Demo
+- Seed Nate Continuity Demo
 - Source Filtering
 - Telegram Capture
 - Text Search TRGM
 - Thought Audit
-- Troubleshooting Services
+- Troubleshooting
 - Typed Edge Classifier
 - Typed Reasoning Edges
 - Update Thought MCP
@@ -193,7 +193,7 @@
 - Wiki Synthesis
 - Work Operating Model
 - Workflow Status
-- World Model Diagnostics
+- World Model Diagnostic
 - Twitter Import
 - Capture with Gating
 - Re-Atomize Gmail Thought
@@ -201,19 +201,19 @@
 - Discord Capture
 - Entity Extraction
 - MCP JSON Handling
-- Customer Memory Management
+- Customer Memory Artifacts
 - Extractor Claude
 - Tool Call Testing
-- Sensitivity Backfill
-- Type Backfill
+- Backfill Sensitivity
+- Backfill Type
 - Repo Learning Coach
 - Update README Contributions
 - Brain Backup
 - Enhanced Thoughts
 - Entity Extraction Worker
-- Fingerprint Backfill
+- Backfill Fingerprints
 - Setup Script
-- Hermes OB1 Testing
+- Hermes OB1 Tests
 - Screenshot Capture
 - Template Metadata
 - Open Brain Policies
@@ -237,7 +237,7 @@
 - Instagram Import Package
 - ClawHub Publishing Notes
 - Gemini State Management
-- Kubernetes Deployment Utilities
+- Kubernetes Deployment
 - Blogger Import Package
 - Report Utilities
 - Guide Generation
@@ -247,11 +247,11 @@
 - X Twitter Import Package
 - OB1 Workflows
 - Dashboard Sidebar Components
-- Agent Memory Smoke Tests
+- Agent Memory Smoke Test
 - Blogger Import
 - Schema-Aware Routing
 - Server Package
-- Issue Management
+- Contribution Workflows
 - Dashboard Authentication
 - Agent Memory Visuals
 - Grok Import
@@ -260,7 +260,7 @@
 - Finding Extraction Tests
 - Workspace ID Resolution
 - Backfill Utilities
-- Schema Management
+- Schema and Dashboard Utilities
 - Stateless Testing
 - Dashboard Type Definitions
 - Fingerprint Deduplication
@@ -270,16 +270,16 @@
 - Video Asset Preparation
 - Dashboard Pro Package
 - Build Scripts
-- Memory Cleanup Tests
+- Memory Cleanup Test
 - Session Management
 - ClawHub Banner Summary
 - Dashboard Pro Authentication
-- CRM and Agent Memory
+- CRM and Agent Tools
 - Hero Summary
 - ChatGPT Extractor
 - Gemini Extractor
 - Gemini History Extractor
-- Open Brain REST Smoke Tests
+- Open Brain REST Smoke Test
 - Card Summary
 - Development Dependencies
 - Project Dependencies
@@ -288,31 +288,31 @@
 - Agentic Harnesses
 - Social Square Summary
 - Thought Card Styles
-- Usage Reporting
+- Usage Report
 - Family Calendar
 - Home Maintenance
 - Household Knowledge
-- Gemini State Tests
+- Gemini State Test
 - Popup Configuration
 - Consolidation Workers
-- Delete Thought MCP
-- Enhanced MCP
-- Smart Ingest
-- Job Hunt
+- Delete Thought Package
+- Enhanced MCP Package
+- Smart Ingest Package
+- Job Hunt Package
 - Kubernetes Deployment
 - Meal Planning
 - Voiceover Generation
-- OB Graph
-- Professional CRM
+- OB Graph Package
+- Professional CRM Package
 - Readwise Capture
 - Learning Capture Workflows
 - Client Exports Builder
-- Server Configuration
-- Wiki Management
+- Server Package
+- Wiki Article Processing
 - Work Model Activation
 - Cache Management
 - Voiceover Metadata
-- Sidebar Layout
+- Dashboard Layout
 - Schema Definition
 - Request Configuration
 - Agent Memory Documentation
@@ -340,7 +340,7 @@
 - Learning Coach Resources
 - Package Configuration
 - Issue Template Setup
-- Testing Configuration
+- Atomization Testing
 - Autobiography Generation
 - Ingestion API Routes
 - Search Functionality
@@ -349,9 +349,9 @@
 - Search Functionality
 - Fingerprinting Functions
 - Learning Coach Overview
-- Heatmap Source Filter
-- Settings Page
-- File Ingestion Resources
+- Heatmap Source Filtering
+- Settings Management
+- File Ingestion Processes
 - Playbook Documentation
 - Auditor Configuration
 - Duplicates Management
@@ -367,17 +367,17 @@
 - REST API Configuration
 - Proxy Configuration
 - Capture Classification
-- Auto-Capture Tools
-- Brain Health Management
+- Auto-Capture Protocol
+- Brain Health Monitoring
 - Learning Coach Configuration
 - File Ingestion Resources
-- Migration Tools
+- Migration Scripts
 - Wiki Article Page
 - Type Definitions
 - Update API Routes
 - MCP Update Configuration
 - CORS Headers
-- Server Configuration
+- Server Request Handling
 - Prompt Configuration
 - ESLint Configuration
 - Next.js Configuration
@@ -390,9 +390,9 @@
 - Layout Styles
 - Thoughts Schema Script
 - Household Knowledge App
-- Open Brain Capture Setup
+- Open Brain Capture Configuration
 - Changelog Documentation
-- OpenClaw Memory Skill
+- OpenClaw Memory Skills
 - Telegram Thought Capture
 - Loop Card Prompt
 - Meal Planning App
@@ -400,7 +400,7 @@
 - OB Graph App
 - Middleware Configuration
 - Open Brain Dashboard Config
-- Open Brain Dashboard Config
+- Open Brain Dashboard Pro Config
 - Svelte Configuration
 - Row Level Security
 - Professional CRM App
@@ -408,11 +408,11 @@
 - ChatGPT Conversation Import
 - Aiception Skill
 - Infographic Generator Skill
-- Obsidian Vault Requirements
+- Obsidian Vault Import
 - Key Generation
 - Agentic Harnesses for Codex
 - OB1 Local HTTP Skill
-- OpenClaw Memory Skill
+- OpenClaw Memory Skills
 - Research Synthesis Skill
 - Weekly Signal Diff Skill
 - Live Search Upgrade
@@ -443,7 +443,7 @@
 - Continuity Layer Diagram
 - Data Model ER Diagram
 - Evaluation Dashboard Diagram
-- OpenClaw Skill Distribution Diagram
+- OpenClaw Plugin Skill Diagram
 - Recall Lifecycle Diagram
 - Recall Trace Debug Diagram
 - Review Queue Flow Diagram
@@ -473,7 +473,7 @@
 - General Screenshot
 - Continuity Evidence
 - Continuity Pending Evidence
-- Continuity Pending Evidence
+- General Screenshot
 - General Screenshot
 - Continuity Rejected Evidence
 - General Screenshot
@@ -489,23 +489,23 @@
 - Recall Lifecycle Overview
 - Recall Trace Debugging
 - Review Queue Process
-- Taskflow Handoff
+- Taskflow Handoff Log
 - Trust Ladder Framework
-- Writeback Lifecycle
+- Writeback Lifecycle Overview
 - Agent Dashboard Walkthrough
-- Guide Cover
-- Guide Dashboard
-- Short Video
-- Long Video
+- Guide Cover Design
+- Guide Dashboard Overview
+- Short Video Clip
+- Long Video Clip
 - Extensions Overview
 - Discord Release Update
 - Knowledge Graph Rebuild
 - Markdown Linting
 - Self-hosted Open Brain
-- 128 Icon
-- 16 Icon
-- 32 Icon
-- 48 Icon
+- Icon 128px
+- Icon 16px
+- Icon 32px
+- Icon 48px
 - Deprecation Warning
 - Directory Name
 - Environment File
@@ -518,7 +518,7 @@
 - Edge Function Optimization
 - Gmail OAuth State
 - Grok Export/Import
-- Instagram Import
+- Instagram Import Process
 - Life Engine Skill
 - Live Retrieval Skill
 - Local Brain Docker Setup
@@ -526,8 +526,8 @@
 - Panning for Gold Skill
 - Perplexity Import Requirements
 - Readwise Import Requirements
-- Favicon
-- Aiception Tool
+- Favicon Design
+- Aiception Overview
 - Skill Naming
 
 ## God Nodes (most connected - your core abstractions)
@@ -669,7 +669,7 @@ Nodes (37): channel, id, kind, thread_id, entities, customers, files, orgs (+29 
 Cohesion: 0.05
 Nodes (37): channel, id, kind, thread_id, entities, customers, files, orgs (+29 more)
 
-### Community 19 - "Operating Model Management"
+### Community 19 - "Operating Model Activation"
 Cohesion: 0.06
 Nodes (29): app, ARTIFACTS, baseEntrySchema, buildScheduleRecommendations(), buildUserMarkdown(), cadenceBucket(), CheckpointRecord, DEFAULT_USER_ID (+21 more)
 
@@ -701,11 +701,11 @@ Nodes (27): duplicatesResponse(), filterRestricted(), filterThoughts(), findThou
 Cohesion: 0.11
 Nodes (4): _StubProvider, TestPrefetchAndCache, TestSessionEnd, TestSyncTurn
 
-### Community 28 - "Thought Capture"
+### Community 28 - "Capture Route"
 Cohesion: 0.14
 Nodes (17): POST(), extractMetadata(), extractKey(), requireAuth(), validateAccessKey(), captureThought(), getSQL(), listThoughts() (+9 more)
 
-### Community 29 - "Entity Extraction"
+### Community 29 - "Entity Extraction Worker"
 Cohesion: 0.10
 Nodes (22): ENTITY_EXTRACTION_MAX_CALLS, ExtractedEntity, ExtractedRelationship, extractEntities(), ExtractionCostCapError, ExtractionResult, FETCH_TIMEOUT_MS, fetchWithTimeout() (+14 more)
 
@@ -713,7 +713,7 @@ Nodes (22): ENTITY_EXTRACTION_MAX_CALLS, ExtractedEntity, ExtractedRelationship,
 Cohesion: 0.07
 Nodes (28): dependencies, @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, iron-session, next, react, react-dom (+20 more)
 
-### Community 31 - "Plugin Index"
+### Community 31 - "Plugin Source Code"
 Cohesion: 0.09
 Nodes (23): assertNoPatternOnlyObjects(), assertObjectProperties(), checks, fail(), channelParameters, memoryPayloadParameters, modelIntentParameters, nullableString (+15 more)
 
@@ -741,7 +741,7 @@ Nodes (10): _as_bool(), _clean_text_for_capture(), _default_config(), _format_re
 Cohesion: 0.12
 Nodes (22): ALLOWED_TYPES, EXTRACTION_PROMPT, PERSONAL_PATTERNS, PreparedPayload, PrepareThoughtOpts, RESTRICTED_PATTERNS, SENSITIVITY_TIERS, SensitivityResult (+14 more)
 
-### Community 38 - "Conversation Reporting"
+### Community 38 - "Conversation Importing"
 Cohesion: 0.13
 Nodes (14): writeReport(), chunk_by_headings(), chunk_note(), content_hash(), extract_date(), iter_notes(), _jsonify_frontmatter(), llm_distill() (+6 more)
 
@@ -781,7 +781,7 @@ Nodes (23): cancelSync(), checkSyncTabHealthy(), closeSyncTab(), delay(), driveC
 Cohesion: 0.22
 Nodes (24): authExpiredResult(), backoffDelay(), clearAuthExpired(), extractMessageText(), fetchWithRetry(), finishRun(), flattenMessageTree(), formatForIngest() (+16 more)
 
-### Community 49 - "Manifest Configuration"
+### Community 49 - "Manifest File"
 Cohesion: 0.08
 Nodes (24): action, default_icon, default_popup, default_title, background, service_worker, content_scripts, 128 (+16 more)
 
@@ -929,7 +929,7 @@ Nodes (17): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib
 Cohesion: 0.12
 Nodes (10): AuditResult, buildAuditContent(), Category, EXCLUDED_TYPES, Finding, PriorAudit, Severity, storeAuditReport() (+2 more)
 
-### Community 87 - "Auto Capture Metadata"
+### Community 87 - "Recipe Metadata"
 Cohesion: 0.12
 Nodes (16): requires_skills, author, github, category, created, description, difficulty, estimated_time (+8 more)
 
@@ -941,7 +941,7 @@ Nodes (16): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.17
 Nodes (15): args, buildFingerprint(), checkFingerprintsExist(), deleteIds(), DESTRUCTIVE, __dirname, env, fetchBatch() (+7 more)
 
-### Community 90 - "Promotional Asset Generation"
+### Community 90 - "Promotional Assets"
 Cohesion: 0.42
 Nodes (16): FreeTypeFont, Image, ImageDraw, add_microtype(), banner(), draw_footer(), draw_logo_lockup(), fit_logo() (+8 more)
 
@@ -957,7 +957,7 @@ Nodes (16): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.12
 Nodes (16): author, github, category, created, description, difficulty, estimated_time, name (+8 more)
 
-### Community 94 - "Agent Memory Recipes"
+### Community 94 - "OpenClaw Recipe Metadata"
 Cohesion: 0.12
 Nodes (16): requires_skills, author, github, category, created, description, difficulty, estimated_time (+8 more)
 
@@ -981,7 +981,7 @@ Nodes (16): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.12
 Nodes (16): author, github, category, created, description, difficulty, estimated_time, name (+8 more)
 
-### Community 100 - "Research Workflow"
+### Community 100 - "Research Decision Workflow"
 Cohesion: 0.12
 Nodes (16): author, github, category, created, description, difficulty, estimated_time, name (+8 more)
 
@@ -989,11 +989,11 @@ Nodes (16): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.20
 Nodes (16): appendLog(), captureWikiThought(), CWD, fetchGmailThoughts(), groupByThread(), isEligible(), loadEnv(), main() (+8 more)
 
-### Community 102 - "Work Model Activation"
+### Community 102 - "Work Operating Model Activation"
 Cohesion: 0.12
 Nodes (16): author, github, category, created, description, difficulty, estimated_time, name (+8 more)
 
-### Community 103 - "World Model Diagnostics"
+### Community 103 - "World Model Diagnostic Activation"
 Cohesion: 0.12
 Nodes (16): author, github, category, created, description, difficulty, estimated_time, name (+8 more)
 
@@ -1005,7 +1005,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 106 - "Agent Memory Management"
+### Community 106 - "Agent Memory"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1021,7 +1021,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 110 - "Brain Smoke Testing"
+### Community 110 - "Brain Smoke Test"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1037,11 +1037,11 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 114 - "Content Deduplication"
+### Community 114 - "Content Fingerprint Deduplication"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 115 - "Daily Digest Generation"
+### Community 115 - "Daily Digest"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1049,11 +1049,11 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 117 - "Edge Function Deployment"
+### Community 117 - "Deploy Edge Function"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 118 - "Edge Function Optimization"
+### Community 118 - "Edge Function Cost Optimization"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1061,7 +1061,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 120 - "Entity Wiki Management"
+### Community 120 - "Entity Wiki"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1073,7 +1073,7 @@ Nodes (15): author, github, category, description, difficulty, estimated_time, n
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 123 - "Fingerprint Backfill"
+### Community 123 - "Fingerprint Dedup Backfill"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1081,7 +1081,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 125 - "Grok Export/Import"
+### Community 125 - "Grok Export Import"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1089,7 +1089,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 127 - "Infographic Generation"
+### Community 127 - "Infographic Generator"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1097,7 +1097,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 129 - "OpenClaw Agent Memory"
+### Community 129 - "OpenClaw Agent Memory Integration"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1109,7 +1109,7 @@ Nodes (16): callAnthropic(), callLLM(), callOpenAI(), callOpenRouter(), extractT
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 132 - "Blogger Journal Import"
+### Community 132 - "Journals Blogger Import"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1117,7 +1117,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 134 - "Life Engine Services"
+### Community 134 - "Life Engine"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1125,7 +1125,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 136 - "Live Retrieval Services"
+### Community 136 - "Live Retrieval"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1137,15 +1137,15 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 139 - "Agentic Harnesses"
+### Community 139 - "N-Agentic Harnesses"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 140 - "Local HTTP Services"
+### Community 140 - "Local HTTP Service"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 141 - "OB Graph Management"
+### Community 141 - "OB Graph"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1157,11 +1157,11 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 144 - "Next Gen Dashboard"
+### Community 144 - "Open Brain Dashboard Next"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 145 - "Pro Dashboard Services"
+### Community 145 - "Open Brain Dashboard Pro"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1185,15 +1185,15 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 151 - "Claudeception Recipes"
+### Community 151 - "Claudeception Recipe"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 152 - "Panning for Gold Recipes"
+### Community 152 - "Panning for Gold Recipe"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 153 - "Remote MCP Services"
+### Community 153 - "Remote MCP"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1221,7 +1221,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 160 - "OpenClaw Memory Skills"
+### Community 160 - "OpenClaw Agent Memory Skills"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1237,7 +1237,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 164 - "Nate Continuity Demo"
+### Community 164 - "Seed Nate Continuity Demo"
 Cohesion: 0.23
 Nodes (14): assert(), batches, commonEntities(), dashboardUrl(), endpoint, fail(), listStatus(), main() (+6 more)
 
@@ -1257,7 +1257,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 169 - "Troubleshooting Services"
+### Community 169 - "Troubleshooting"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1297,7 +1297,7 @@ Nodes (15): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
-### Community 179 - "World Model Diagnostics"
+### Community 179 - "World Model Diagnostic"
 Cohesion: 0.13
 Nodes (15): author, github, category, created, description, difficulty, estimated_time, name (+7 more)
 
@@ -1329,7 +1329,7 @@ Nodes (14): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.16
 Nodes (13): json(), McpJsonRpcResponse, parseMcpResponse(), POST(), ContactRow(), CrmPage(), CrmPersonRow, CrmTier (+5 more)
 
-### Community 187 - "Customer Memory Management"
+### Community 187 - "Customer Memory Artifacts"
 Cohesion: 0.13
 Nodes (15): customers, files, people, repos, topics, memory_payload, artifacts, constraints (+7 more)
 
@@ -1337,11 +1337,11 @@ Nodes (15): customers, files, people, repos, topics, memory_payload, artifacts, 
 Cohesion: 0.28
 Nodes (13): classifyTurn(), collectSearchRoots(), dedupeElements(), extractConversationId(), extractTurnText(), extractVisibleResponse(), filterDeepestMatches(), findDirectMessageCandidates() (+5 more)
 
-### Community 190 - "Sensitivity Backfill"
+### Community 190 - "Backfill Sensitivity"
 Cohesion: 0.17
 Nodes (12): apply, __dirname, dryRun, envPath, envVars, headers, SUPABASE_TIMEOUT_MS, buildContentFingerprint() (+4 more)
 
-### Community 191 - "Type Backfill"
+### Community 191 - "Backfill Type"
 Cohesion: 0.18
 Nodes (13): args, batchSizeArg, __dirname, DRY_RUN, env, fetchBatch(), headers, main() (+5 more)
 
@@ -1365,7 +1365,7 @@ Nodes (13): author, github, category, created, description, difficulty, estimate
 Cohesion: 0.15
 Nodes (13): author, github, category, description, difficulty, estimated_time, name, requires (+5 more)
 
-### Community 197 - "Fingerprint Backfill"
+### Community 197 - "Backfill Fingerprints"
 Cohesion: 0.20
 Nodes (11): buildContentFingerprint(), __dirname, env, fetchBatch(), HEADERS, loadState(), main(), normalizeForFingerprint() (+3 more)
 
@@ -1373,7 +1373,7 @@ Nodes (11): buildContentFingerprint(), __dirname, env, fetchBatch(), HEADERS, lo
 Cohesion: 0.32
 Nodes (11): setup.sh script, check_prereqs(), clone_supabase(), copy_init_scripts(), die(), link_functions(), log(), main() (+3 more)
 
-### Community 199 - "Hermes OB1 Testing"
+### Community 199 - "Hermes OB1 Tests"
 Cohesion: 0.15
 Nodes (3): configured(), _mock_urlopen_response(), TestSystemPromptBlock
 
@@ -1469,7 +1469,7 @@ Nodes (12): ClawHub Publishing Notes, NBJ OB1 Agent Memory for OpenClaw 0.1.0, N
 Cohesion: 0.21
 Nodes (6): canTransition(), createInitialState(), recordCompletion(), resetToIdle(), transition(), wasGenuinelyIngested()
 
-### Community 223 - "Kubernetes Deployment Utilities"
+### Community 223 - "Kubernetes Deployment"
 Cohesion: 0.17
 Nodes (6): app, corsHeaders, DB_PORT, pool, ThoughtMatch, ThoughtRecord
 
@@ -1505,7 +1505,7 @@ Nodes (11): dependencies, dotenv, @supabase/supabase-js, description, main, name
 Cohesion: 0.18
 Nodes (11): OB1 PR Follow-Ups Workflow, OB1 PR Gate Workflow, Release Drafter Workflow, Update README Contributions Workflow, Welcome New Contributors Workflow, Open Brain Concepts, Open Brain Robots.txt, Dashboard Template README (+3 more)
 
-### Community 233 - "Agent Memory Smoke Tests"
+### Community 233 - "Agent Memory Smoke Test"
 Cohesion: 0.35
 Nodes (10): assert(), fail(), request(), endpoint, main(), recallPayload(), requiredEnv(), summary (+2 more)
 
@@ -1521,7 +1521,7 @@ Nodes (10): ExtractedMetadata, extractMetadata(), findOrCreatePerson(), getEmbed
 Cohesion: 0.18
 Nodes (10): devDependencies, hono, @hono/mcp, @hono/node-server, @modelcontextprotocol/sdk, name, private, scripts (+2 more)
 
-### Community 237 - "Issue Management"
+### Community 237 - "Contribution Workflows"
 Cohesion: 0.38
 Nodes (10): review-pr, Blank Issue, Bug Report, Extension Proposal, Feature Request, Non-Technical Contribution, Recipe / Contribution Idea, Auto-Label PRs (+2 more)
 
@@ -1549,7 +1549,7 @@ Nodes (5): __dirname, extractor, __filename, helperPath, helperSource
 Cohesion: 0.33
 Nodes (9): BASE_URL, HEADERS, main(), parseArgs(), parseParentIds(), resolveArtifactPath(), sbGet(), sbPatch() (+1 more)
 
-### Community 246 - "Schema Management"
+### Community 246 - "Schema and Dashboard Utilities"
 Cohesion: 0.20
 Nodes (10): Schema Name, Dashboard Snippets, Dashboard Snippet — CRM Tier List, Per-Agent Identity, Readwise Books Cache, Recency-Boosted match_thoughts RPC, Smart Ingest Pipeline Tables, Text Search Trigram Index (+2 more)
 
@@ -1585,7 +1585,7 @@ Nodes (8): name, private, scripts, build, dev, lint, start, version
 Cohesion: 0.22
 Nodes (9): scripts, build, dev, dev:client, dev:server, lint, preview, serve (+1 more)
 
-### Community 256 - "Memory Cleanup Tests"
+### Community 256 - "Memory Cleanup Test"
 Cohesion: 0.28
 Nodes (7): apply, endpoint, fail(), projectIds, request(), requiredEnv(), result
 
@@ -1601,7 +1601,7 @@ Nodes (7): generated_at, duration_ms, image_path, status, models, gpt-image-2, p
 Cohesion: 0.32
 Nodes (6): AuthError, getSession(), requireSession(), requireSessionOrRedirect(), SessionData, sessionOptions
 
-### Community 260 - "CRM and Agent Memory"
+### Community 260 - "CRM and Agent Tools"
 Cohesion: 0.25
 Nodes (8): Professional CRM, Agent Memory API, Chrome Capture Extension, Consolidation Workers, Delete Thought MCP, Discord Capture, Enhanced MCP Server, Open Brain REST
 
@@ -1621,7 +1621,7 @@ Nodes (7): collectMessages(), extractConversationId(), extractMessageText(), ext
 Cohesion: 0.46
 Nodes (7): decodeBytes(), extractGeminiHistory(), extractHistoryTurn(), parseAdaptive(), parseFramedResponse(), parseHistoryPayload(), stripLeadingPrefix()
 
-### Community 265 - "Open Brain REST Smoke Tests"
+### Community 265 - "Open Brain REST Smoke Test"
 Cohesion: 0.29
 Nodes (5): request(), baseUrl, capture(), createdIds, keep
 
@@ -1657,7 +1657,7 @@ Nodes (7): generated_at, duration_ms, image_path, status, models, gpt-image-2, p
 Cohesion: 0.29
 Nodes (4): importanceLabels, importanceStyles, typeColors, typeColors
 
-### Community 274 - "Usage Reporting"
+### Community 274 - "Usage Report"
 Cohesion: 0.29
 Nodes (6): ignored_memory_ids, usage_notes, memory_123, memory_456, memory_789, used_memory_ids
 
@@ -1673,7 +1673,7 @@ Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supaba
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
-### Community 278 - "Gemini State Tests"
+### Community 278 - "Gemini State Test"
 Cohesion: 0.29
 Nodes (5): __dirname, __filename, helperPath, helperSource, stateMod
 
@@ -1685,19 +1685,19 @@ Nodes (5): ensureHostPermission(), normalizeEndpoint(), saveConfig(), showResult
 Cohesion: 0.29
 Nodes (6): compilerOptions, strict, imports, @supabase/supabase-js, tasks, check
 
-### Community 281 - "Delete Thought MCP"
+### Community 281 - "Delete Thought Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
-### Community 282 - "Enhanced MCP"
+### Community 282 - "Enhanced MCP Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
-### Community 283 - "Smart Ingest"
+### Community 283 - "Smart Ingest Package"
 Cohesion: 0.29
 Nodes (6): imports, @supabase/supabase-js, tasks, check, fmt, lint
 
-### Community 284 - "Job Hunt"
+### Community 284 - "Job Hunt Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
@@ -1713,11 +1713,11 @@ Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supaba
 Cohesion: 0.29
 Nodes (5): audioPath, buffer, metaPath, outputDir, SCRIPT_PATHS
 
-### Community 288 - "OB Graph"
+### Community 288 - "OB Graph Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
-### Community 289 - "Professional CRM"
+### Community 289 - "Professional CRM Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
@@ -1733,11 +1733,11 @@ Nodes (7): Perplexity Conversation Import, Provenance Chains Pipeline, Readwise 
 Cohesion: 0.62
 Nodes (6): build_exports(), build_zip_from_dir(), copy_tree(), main(), reset_dir(), Path
 
-### Community 293 - "Server Configuration"
+### Community 293 - "Server Package"
 Cohesion: 0.29
 Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supabase-js, zod
 
-### Community 294 - "Wiki Management"
+### Community 294 - "Wiki Article Processing"
 Cohesion: 0.33
 Nodes (4): readArticles(), WIKI_ARTIFACT_DIR, WikiArticleMeta, WikiIndexPage()
 
@@ -1749,7 +1749,7 @@ Nodes (6): imports, hono, @hono/mcp, @modelcontextprotocol/sdk, @supabase/supaba
 Cohesion: 0.33
 Nodes (5): bytes, model_id, source, voice_id, voice_name
 
-### Community 298 - "Sidebar Layout"
+### Community 298 - "Dashboard Layout"
 Cohesion: 0.33
 Nodes (3): geistMono, geistSans, metadata
 
@@ -1849,7 +1849,7 @@ Nodes (4): name, private, type, version
 Cohesion: 0.67
 Nodes (4): Issue Template Configuration, Primitive Submission Template, Pull Request Template, Release Drafter Configuration
 
-### Community 326 - "Testing Configuration"
+### Community 326 - "Atomization Testing"
 Cohesion: 0.50
 Nodes (3): atomizeOpts, __dirname, env
 
@@ -1861,7 +1861,7 @@ Nodes (3): compute(), normalize(), sha256()
 Cohesion: 0.67
 Nodes (4): What Repo Learning Coach Builds, The Content Contract, The Open Brain Bridge, Research-to-Decision Workflow Template
 
-### Community 337 - "File Ingestion Resources"
+### Community 337 - "File Ingestion Processes"
 Cohesion: 0.50
 Nodes (4): Open Source Stack Notes, Heavy File Ingestion For Claude Code, Heavy File Ingestion For Codex, Work Operating Model
 
@@ -1885,11 +1885,11 @@ Nodes (3): Readwise Capture Integration, Slack Capture Integration, Smart Ingest
 Cohesion: 0.67
 Nodes (3): Classifier Prompt, Adaptive Capture Classification, Recipe Name
 
-### Community 355 - "Auto-Capture Tools"
+### Community 355 - "Auto-Capture Protocol"
 Cohesion: 0.67
 Nodes (3): Atomizer, Auto-Capture Protocol, Brain Smoke Test
 
-### Community 356 - "Brain Health Management"
+### Community 356 - "Brain Health Monitoring"
 Cohesion: 0.67
 Nodes (3): Brain Backup and Export, Brain Health Monitoring, Editorial Policy + Weekly Auditor
 
@@ -1905,7 +1905,7 @@ Nodes (3): Resources, Heavy File Ingestion for Claude Desktop, Open Brain Compan
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `corsHeaders` connect `Session Management` to `Entity Extraction`, `Memory API`?**
+- **Why does `corsHeaders` connect `Session Management` to `Entity Extraction Worker`, `Memory API`?**
   _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Are the 14 inferred relationships involving `OB1MemoryProvider` (e.g. with `_StubProvider` and `TestExtractFindings`) actually correct?**
   _`OB1MemoryProvider` has 14 INFERRED edges - model-reasoned connections that need verification._
@@ -1913,9 +1913,9 @@ _Questions this graph is uniquely positioned to answer:_
   _284 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Schema Properties` be split into smaller, more focused modules?**
   _Cohesion score 0.055964653902798235 - nodes in this community are weakly interconnected._
-- **Why does `linkThoughtToEntity()` connect `Gmail Correspondents Backfill` to `Entity Extraction`?**
+- **Why does `linkThoughtToEntity()` connect `Gmail Correspondents Backfill` to `Entity Extraction Worker`?**
   _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Should `API Request Handling` be split into smaller, more focused modules?**
   _Cohesion score 0.06233062330623306 - nodes in this community are weakly interconnected._
-- **Why does `writeReport()` connect `Conversation Reporting` to `Thought Ingestion`, `ChatGPT Ingestion`, `Atomization Packs`?**
+- **Why does `writeReport()` connect `Conversation Importing` to `Thought Ingestion`, `ChatGPT Ingestion`, `Atomization Packs`?**
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
